@@ -143,6 +143,7 @@ CGTN阿语,https://0472.org/hls/cgtna.m3u8
 CCTV5,http://gmxw.7766.org:808/hls/93/index.m3u8
 CCTV8,http://gmxw.7766.org:808/hls/96/index.m3u8
 CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+CCTV16,http://gmxw.7766.org:808/hls/169/index.m3u8
 CGTN法语,http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8
 支持作者,https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4
 CCTV1综合,http://tvbox6.icu/tv/migu.php?id=cctv1
@@ -315,14 +316,11 @@ CETV-4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 卫视频道,#genre#
 湖南卫视,http://101.35.240.114:88/live.php?id=湖南卫视
 湖南卫视,http://101.35.240.114:88/live.php?id=湖南卫视4K
-浙江卫视,http://101.35.240.114:88/live.php?id=浙江卫视
 浙江卫视,http://101.35.240.114:88/live.php?id=浙江卫视4K
 江苏卫视,http://101.35.240.114:88/live.php?id=江苏卫视4K
-东方卫视,http://101.35.240.114:88/live.php?id=东方卫视
 东方卫视,http://101.35.240.114:88/live.php?id=东方卫视4K
 深圳卫视,http://101.35.240.114:88/live.php?id=深圳卫视4K
 北京卫视,http://101.35.240.114:88/live.php?id=北京卫视
-广东卫视,http://101.35.240.114:88/live.php?id=广东卫视
 广东卫视,http://101.35.240.114:88/live.php?id=广东卫视4K
 东南卫视,http://101.35.240.114:88/live.php?id=东南卫视
 海南卫视,http://101.35.240.114:88/live.php?id=海南卫视
@@ -505,10 +503,9 @@ CETV-4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 云南卫视,http://107.150.60.122/live/ynwshd.m3u8
 云南卫视,http://120.76.248.139/live/bfgd/4200000482.m3u8
 云南卫视,https://zby.130519.xyz/PLTV/11/224/3221226109/index.m3u8
-安徽卫视,http://gmxw.7766.org:808/hls/40/index.m3u8
+东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-深圳卫视,http://gmxw.7766.org:808/hls/45/index.m3u8
 延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
@@ -521,11 +518,10 @@ CETV-4,http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8
 浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
 浙江卫视,http://183.215.134.239:19901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江卫视,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
-浙江卫视,http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
-东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 东方卫视,http://tvbox6.icu/tv/migu.php?id=dfws
 东方卫视,http://183.215.134.239:19901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,http://112.27.235.94:8000/hls/28/index.m3u8
+东方卫视,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 北京卫视,http://112.27.235.94:8000/hls/27/index.m3u8
 江苏卫视,http://tvbox6.icu/tv/migu.php?id=jsws
 江苏卫视,http://125.43.249.76:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1035,6 +1031,7 @@ JJ斗地主,https://live.iill.top/douyin/685317364746
 爱电竞,http://php.jdshipin.com:8880/itv6s.php?cid=wasusyt&id=6000000006000230630
 影视轮播,#genre#
 橙記Orange丶,https://lunbo.ottiptv.cc/douyu/4549169
+baby丶贝贝,https://lunbo.ottiptv.cc/huya/30697189
 baby丶贝贝,https://lunbo.ottiptv.cc/douyu/431460
 小毅主播e,https://lunbo.ottiptv.cc/douyu/11851549
 小毅主播q,https://lunbo.ottiptv.cc/douyu/6906628
@@ -1052,7 +1049,6 @@ Only丶邵氏,https://lunbo.ottiptv.cc/douyu/4246519
 老烟斗鬼故事,https://lunbo.ottiptv.cc/douyu/2337939
 宇宙探索飞船,https://lunbo.ottiptv.cc/douyu/9456028
 铁甲影院,https://lunbo.ottiptv.cc/douyu/1274132
-7师傅,https://lunbo.ottiptv.cc/douyu/17732
 龍組队长天昊,https://lunbo.ottiptv.cc/douyu/1487654
 奇兮兮悄陌,https://lunbo.ottiptv.cc/douyu/953193
 伊太刀刀,https://lunbo.ottiptv.cc/douyu/747764
@@ -1072,6 +1068,7 @@ Only丶邵氏,https://lunbo.ottiptv.cc/douyu/4246519
 小涛讲电影V,https://lunbo.ottiptv.cc/douyu/8415464
 周星星,https://lunbo.ottiptv.cc/huya/11342412
 武林萌主唐小姐,https://lunbo.ottiptv.cc/huya/11336726
+若芸芸,https://lunbo.ottiptv.cc/huya/31217965
 悠悠爱电影,https://lunbo.ottiptv.cc/huya/30611864
 天天影社,https://lunbo.ottiptv.cc/huya/29808803
 涂涂观影团,https://lunbo.ottiptv.cc/huya/30513350
@@ -1987,13 +1984,13 @@ Only丶邵氏,https://lunbo.ottiptv.cc/douyu/4246519
 上虞文化影院,https://t.freetv.fun/live/shang-yu-wen-hua-ying-yuan.m3u8
 之江纪录,https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 绍兴电视台公共,http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-浙江新闻,http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
 浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8
+浙江新闻,http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
+浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?
 浙江国际,http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
 浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
 浙江少儿,http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8
 浙江少儿,http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
-浙江民生,http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 浙江民生,http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8
 浙江钱江,http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8
 湖北频道,#genre#
@@ -2378,7 +2375,6 @@ Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 纪录频道,#genre#
 东丰,http://stream5.jlntv.cn/df/sd/live.m3u8?zjild
 九台,http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
-兵团五师双河影,https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
 双辽,http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
 敦化一套,http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild
 柳河,http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild
@@ -2390,6 +2386,7 @@ Astro 欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 舒兰新闻,http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
 辉南新闻,http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild
 通化县,http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
+靖宇,http://stream8.jlntv.cn/jytv/sd/live.m3u8?zjild
 龙井,http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild
 抖音直播,#genre#
 CCTV-13,http://192.168.31.150:7878/douyin/rid/870887192950
